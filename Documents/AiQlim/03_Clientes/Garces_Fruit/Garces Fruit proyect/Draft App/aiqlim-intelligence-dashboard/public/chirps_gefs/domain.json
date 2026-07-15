@@ -1,0 +1,20 @@
+{
+  "cliente": "garces",
+  "prefijo": "rm_ohiggins",
+  "recorte": {
+    "tipo": "region",
+    "shp": "/Users/carlo/Documents/AiQlim/05_Tecnico/modules/aiqlim_chirps_gefs/Regiones/Regional.shp",
+    "codregiones": [
+      13,
+      6
+    ]
+  },
+  "sitios": [
+    {
+      "nombre": "Planta Mostazal",
+      "lat": -33.998131,
+      "lon": -70.694347,
+      "slug": "mostazal"
+    }
+  ]
+}

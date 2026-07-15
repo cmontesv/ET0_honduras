@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Planta Mostazal",
+        "slug": "mostazal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.694347,
+          -33.998131
+        ]
+      }
+    }
+  ]
+}
